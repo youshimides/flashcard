@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "front": "apple",
+    "back": "яблоко"
+  },
+  {
+    "id": 2,
+    "front": "red",
+    "back": "красный"
+  },
+  {
+    "id": 3,
+    "front": "book",
+    "back": "книга"
+  },
+  {
+    "id": 4,
+    "front": "mirage",
+    "back": "мираж"
+  },
+  {
+    "id": 5,
+    "front": "sun",
+    "back": "солнце"
+  },
+  {
+    "id": 6,
+    "front": "house",
+    "back": "дом"
+  },
+  {
+    "id": 7,
+    "front": "cat",
+    "back": "кот"
+  },
+  {
+    "id": 8,
+    "front": "dog",
+    "back": "собака"
+  },
+  {
+    "id": 9,
+    "front": "tree",
+    "back": "дерево"
+  },
+  {
+    "id": 10,
+    "front": "car",
+    "back": "машина"
+  }
+]
